@@ -1,9 +1,14 @@
-# **Welcome to the MaintenanceScheduler wiki!**
+# Home
 
-Here you can find the roadmap and current features being worked on.
+Maintenance Scheduler is a docker app that helps you keep track of various maintenance tasks you may have and sends email reminders. 
 
-**AI Disclourse:** AI was used to create the initial prototype and helps with on going development.
+This wiki contains the current roadmap and documentation for the project.
 
-### Contributors:
+**AI Disclourse:** AI was used to create the initial prototype and continues to be a co-developer.
+
+### How to Support
+The dev team is currently not accepting monetary donations. However, finding bugs and opening issues for features you would like to see is a great way to support the project. (if you are able to contribute to fixing/adding them yourself it would be greatly appreciated and is highly encouraged.)
+
+### Project Contributors:
 Charlie-I-Am
 
